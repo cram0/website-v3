@@ -8,6 +8,7 @@ import Resume from "./pages/Resume";
 import Support from "./pages/Support";
 import SussyColors from "./pages/SussyColors";
 import YoutubeDisableSettings from "./pages/YoutubeDisableSettings";
+import AmbientLightForTwitch from "./pages/AmbientLightForTwitch";
 
 import MainLayout from "./layouts/MainLayout";
 
@@ -24,6 +25,10 @@ function App() {
           <Route
             path="youtube-disable-settings"
             element={<YoutubeDisableSettings />}
+          />
+          <Route
+            path="ambient-light-for-twitch"
+            element={<AmbientLightForTwitch />}
           />
         </Route>
       </Routes>
