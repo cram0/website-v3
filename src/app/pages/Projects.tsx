@@ -60,6 +60,14 @@ const projects: Project[] = [
     projectUrl: "",
     page: "youtube-disable-settings",
   },
+  {
+    name: "Ambient Light for Twitch",
+    description:
+      "A Chrome extension that adds a soft, colorful glow around the Twitch player that follows the colors of the stream.",
+    imgUrl: "/projects/ambient-light-for-twitch.png",
+    projectUrl: "",
+    page: "ambient-light-for-twitch",
+  },
 ];
 
 function ImageWithLoader({ src, alt }: { src: string; alt: string }) {
